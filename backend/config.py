@@ -96,6 +96,11 @@ DATABASE_URL = os.getenv("DATABASE_URL", f"sqlite:///{(BASE_DIR / 'taxsync.db').
 # ---------------------------------------------------------------- auth
 JWT_HOURS = int(os.getenv("JWT_HOURS", "12"))
 COOKIE_SECURE = _flag("COOKIE_SECURE", IS_PROD)       # HTTPS-only cookie in production
+COOKIE_SAMESITE = os.getenv("COOKIE_SAMESITE", "Lax").strip().capitalize()
+if COOKIE_SAMESITE not in {"Lax", "Strict", "None"}:
+    raise ValueError("COOKIE_SAMESITE must be Lax, Strict, or None")
+if COOKIE_SAMESITE == "None" and not COOKIE_SECURE:
+    raise ValueError("COOKIE_SECURE must be enabled when COOKIE_SAMESITE=None")
 MIN_PASSWORD_LENGTH = 8
 PRIVACY_NOTICE_VERSION = "2026-10"                          # bump when the notice text changes
 GRIEVANCE_CONTACT = os.getenv("GRIEVANCE_CONTACT", "")      # DPDP grievance officer email / phone (set in .env)

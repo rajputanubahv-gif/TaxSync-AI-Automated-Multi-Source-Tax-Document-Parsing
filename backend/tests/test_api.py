@@ -78,6 +78,22 @@ def test_login_logout_and_wrong_password(app):
     assert client(app).post("/api/auth/register", json={"email": "x@test.in", "password": "short"}).status_code == 400
 
 
+def test_cross_site_session_cookie_is_secure_and_samesite_none(app, monkeypatch):
+    import config
+    monkeypatch.setattr(config, "COOKIE_SAMESITE", "None")
+    monkeypatch.setattr(config, "COOKIE_SECURE", True)
+
+    client(app, "cross-site@test.in")
+    c = client(app)
+    cookie = c.post("/api/auth/login", json={
+        "email": "cross-site@test.in", "password": "secret123"
+    }).headers["Set-Cookie"]
+    assert "SameSite=None" in cookie and "Secure" in cookie and "HttpOnly" in cookie
+
+    cleared = c.post("/api/auth/logout").headers["Set-Cookie"]
+    assert "SameSite=None" in cleared and "Secure" in cleared and "HttpOnly" in cleared
+
+
 def test_users_cannot_see_each_others_cases(app):
     a, b = client(app, "alice@test.in"), client(app, "bob@test.in")
     cid = a.post("/api/cases", json={}, headers=H).get_json()["id"]

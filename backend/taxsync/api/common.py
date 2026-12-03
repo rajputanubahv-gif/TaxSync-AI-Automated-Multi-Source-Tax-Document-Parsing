@@ -80,12 +80,13 @@ def app_url():
 
 def set_session_cookie(resp, token):
     resp.set_cookie(COOKIE, token, max_age=config.JWT_HOURS * 3600, httponly=True, secure=config.COOKIE_SECURE,
-                    samesite="Lax", path="/")
+                    samesite=config.COOKIE_SAMESITE, path="/")
     return resp
 
 
 def clear_session_cookie(resp):
-    resp.delete_cookie(COOKIE, path="/", samesite="Lax", secure=config.COOKIE_SECURE, httponly=True)
+    resp.delete_cookie(COOKIE, path="/", samesite=config.COOKIE_SAMESITE,
+                       secure=config.COOKIE_SECURE, httponly=True)
     return resp
 
 

@@ -1,5 +1,17 @@
 # Putting TaxSync AI online (free)
 
+## Separate Vercel frontend and Flask backend
+
+Set the Vercel **Production** environment variable `VITE_API_URL` to the backend origin only, for example
+`https://<current-cloudflare-tunnel-host>` (do not append `/api` or a trailing slash), then redeploy. Vite
+embeds this value in the public frontend build; do not use a server-only variable name for it.
+
+On the backend, set `CORS_ORIGINS` to the exact Vercel origin (no trailing slash), such as
+`https://tax-sync-ai-automated-multi-source.vercel.app`. For cookie-based login across these different sites,
+set `COOKIE_SECURE=1` and `COOKIE_SAMESITE=None`, then restart the backend. The API client continues to send
+`X-Requested-With`; do not allow wildcard CORS origins when credentials are enabled. Quick Tunnel hostnames
+can change, so update `VITE_API_URL` and redeploy whenever the active tunnel hostname changes.
+
 The three models need several GB of memory, so free hosts with 512 MB (Render free, many others) cannot run
 them. A **Hugging Face Docker Space** on free *CPU Basic* hardware has 2 vCPU and 16 GB RAM, which is enough.
 Data that must survive restarts goes to a free **Neon** PostgreSQL database, and email goes through **Brevo**,
