@@ -1,0 +1,13 @@
+**/__pycache__
+**/.pytest_cache
+backend/.venv
+backend/uploads
+backend/*.db*
+backend/.env
+backend/tests/output
+backend/training_data
+frontend/node_modules
+frontend/dist
+frontend/e2e-report
+frontend/test-results
+.git

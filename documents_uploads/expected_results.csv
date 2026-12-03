@@ -1,0 +1,41 @@
+﻿set,files,person (fake),age,salary,tds_form16,fd_interest,form16_part_b_regime,part_b_deductions,hra_exempt,expected_old_tax,expected_new_tax,expected_cheaper,expected_saving,tds_credited,expected_refund,expected_to_pay,warnings
+set_01,upload_001_form16_part_a_b.pdf + upload_002_form26as.pdf + upload_003_bank_statement.pdf,SANA IYER,below_60,1507000,132500,0,old,80C=150000 80D=25000,155000,155880,98720,new,57160,132500,33780,0,-
+set_02_old_regime,upload_004_form16_part_a_b.pdf + upload_005_form26as.pdf + upload_006_bank_statement.pdf,SWATI FERNANDES,below_60,1972000,120500,139000,old,80C=150000 80D=25000 80CCD(1B)=50000 80E=75000,540000,185170,217360,old,32190,134400,0,50770,-
+set_03,upload_007_form16_part_a_b.pdf + upload_008_form26as.pdf + upload_009_bank_statement.pdf,PRIYA DESHMUKH,below_60,6218000,1479800,0,new,-,0,1902360,1628080,new,274280,1479800,0,148280,-
+set_04,upload_010_form16_part_a_b.pdf + upload_011_form26as.pdf + upload_012_bank_statement.pdf,ADITYA YADAV,below_60,3848000,799600,63500,new,-,0,1009790,760420,new,249370,805952,45532,0,-
+set_05_senior,upload_013_form16_part_a_b.pdf + upload_014_form26as.pdf + upload_015_bank_statement.pdf,MOHIT KAPOOR,60_to_80,1057000,0,0,new,-,0,116580,0,new,116580,0,0,0,-
+set_06_old_regime,upload_016_form16_part_a_b.pdf + upload_017_form26as.pdf + upload_018_bank_statement.pdf,SACHIN MUKHERJEE,below_60,1401000,73700,0,old,80C=150000 80D=25000 80CCD(1B)=50000,313000,77580,82060,old,4480,73700,0,3880,-
+set_07,upload_019_form16_part_a_b.pdf + upload_020_form26as.pdf + upload_021_bank_statement.pdf,SURESH D'SOUZA,below_60,902000,37200,0,old,80C=120000,143000,30990,0,new,30990,37200,37200,0,-
+set_08,upload_022_form16_part_a_b.pdf + upload_023_form26as.pdf + upload_024_bank_statement.pdf,ARJUN PANDEY,below_60,598000,18000,0,new,-,0,22980,0,new,22980,18000,18000,0,-
+set_09,upload_025_form16_part_a_b.pdf + upload_026_form26as.pdf + upload_027_bank_statement.pdf,ANIL DESAI,below_60,731000,0,0,new,-,0,50650,0,new,50650,0,0,0,-
+set_10,upload_028_form16_part_a_b.pdf + upload_029_form26as.pdf + upload_030_bank_statement.pdf,SANA SAXENA,below_60,1418000,72000,0,new,-,0,231820,84790,new,147030,72000,0,12790,-
+set_11_old_regime,upload_031_form16_part_a_b.pdf + upload_032_form26as.pdf + upload_033_bank_statement.pdf,PRADEEP JOSHI,below_60,1467000,93600,0,old,80C=150000 80D=25000 80CCD(1B)=50000,377000,78000,92420,old,14420,93600,15600,0,-
+set_12,upload_034_form16_part_a_b.pdf + upload_035_form26as.pdf + upload_036_bank_statement.pdf,AARAV FERNANDES,below_60,841000,12000,0,new,-,0,73530,0,new,73530,12000,12000,0,-
+set_13,upload_037_form16_part_a_b.pdf + upload_038_form26as.pdf + upload_039_bank_statement.pdf,SURESH VERMA,below_60,826000,18000,70500,new,-,0,85070,0,new,85070,25048,25048,0,-
+set_14,upload_040_form16_part_a_b.pdf + upload_041_form26as.pdf + upload_042_bank_statement.pdf,REKHA DESAI,below_60,933000,6000,0,new,-,0,92660,0,new,92660,6000,6000,0,-
+set_15_old_regime,upload_043_form16_part_a_b.pdf + upload_044_form26as.pdf + upload_045_bank_statement.pdf,SRIDHAR D'SOUZA,below_60,1456000,60700,0,old,80C=150000 80D=25000 80CCD(1B)=50000 80E=55000,379000,63860,90640,old,26780,60700,0,3160,-
+set_16,upload_046_form16_part_a_b.pdf + upload_047_form26as.pdf + upload_048_bank_statement.pdf,SWATI KULKARNI,below_60,1085000,102500,0,old,80C=90000 80D=12000,0,102540,0,new,102540,102500,102500,0,-
+set_17,upload_049_form16_part_a_b.pdf + upload_050_form26as.pdf + upload_051_bank_statement.pdf,SHWETA PATEL,below_60,1886000,160300,0,new,-,0,377830,168830,new,209000,160300,0,8530,-
+set_18_tds_mismatch,upload_052_form16_part_a_b.pdf + upload_053_form26as.pdf + upload_054_bank_statement.pdf,RAMESH BHATT,below_60,3689000,656200,83000,new,-,0,966260,716660,new,249600,555130,0,161530,TAN FPTW08619P: Form 16 TDS 656200.00 vs 26AS TDS 546830.00 (difference 109370.00)
+set_19,upload_055_form16_part_a_b.pdf + upload_056_form26as.pdf + upload_057_bank_statement.pdf,MEENA NAIDU,below_60,2464000,333900,119000,new,-,0,595300,345730,new,249570,345800,70,0,-
+set_20_old_regime,upload_058_form16_part_a_b.pdf + upload_059_form26as.pdf + upload_060_bank_statement.pdf,TARUN NAIDU,below_60,1815000,114600,0,old,80C=150000 80D=25000 80CCD(1B)=50000 80E=65000,484000,114610,154090,old,39480,114600,0,10,-
+set_21_senior,upload_061_form16_part_a_b.pdf + upload_062_form26as.pdf + upload_063_bank_statement.pdf,SACHIN YADAV,60_to_80,1926000,212400,0,new,-,0,387710,177010,new,210700,212400,35390,0,-
+set_22,upload_064_form16_part_a_b.pdf + upload_065_form26as.pdf + upload_066_bank_statement.pdf,VIVAAN MALHOTRA,below_60,1242000,123200,0,old,80C=50000 80CCD(1B)=50000,0,144960,0,new,144960,123200,123200,0,-
+set_23,upload_067_form16_part_a_b.pdf + upload_068_form26as.pdf + upload_069_bank_statement.pdf,KAVITA BHATT,below_60,516000,18000,145500,new,-,0,36190,0,new,36190,32552,32552,0,-
+set_24_tds_mismatch,upload_070_form16_part_a_b.pdf + upload_071_form26as.pdf + upload_072_bank_statement.pdf,MEENA NAIR,below_60,1882000,181300,0,new,-,0,376580,167860,new,208720,151080,0,16780,TAN DMCK77588I: Form 16 TDS 181300.00 vs 26AS TDS 151080.00 (difference 30220.00)
+set_25_old_regime,upload_073_form16_part_a_b.pdf + upload_074_form26as.pdf + upload_075_bank_statement.pdf,DIVYA DUBEY,below_60,1486000,81800,143500,old,80C=150000 80D=25000 80CCD(1B)=50000,357000,115960,117750,old,1790,96152,0,19808,-
+set_26,upload_076_form16_part_a_b.pdf + upload_077_form26as.pdf + upload_078_bank_statement.pdf,LAKSHMI DAS,below_60,1351000,147400,0,old,80C=120000 80D=25000,91000,136500,74290,new,62210,147400,73110,0,-
+set_27_scanned,upload_079_form16_part_a_b_scanned.pdf + upload_080_form26as_photo.jpg + upload_081_bank_statement_photo.jpg,SURESH D'SOUZA,below_60,3652000,961900,0,old,80C=120000,0,890640,679220,new,211420,961900,282680,0,-
+set_28_scanned,upload_082_form16_part_a_b_scanned.pdf + upload_083_form26as_photo.jpg + upload_084_bank_statement_photo.jpg,KARAN RATHORE,below_60,481000,6000,0,new,-,0,0,0,new,0,6000,6000,0,-
+set_29_scanned,upload_085_form16_part_a_b_scanned.pdf + upload_086_form26as_photo.jpg + upload_087_bank_statement_photo.jpg,ISHA CHATTERJEE,below_60,621000,0,0,new,-,0,27770,0,new,27770,0,0,0,-
+set_30_tds_mismatch,upload_088_form16_part_a_b.pdf + upload_089_form26as.pdf + upload_090_bank_statement.pdf,ARJUN PATEL,below_60,1467000,163000,0,old,80C=150000 80D=25000,0,191720,92370,new,99350,135830,43460,0,TAN YYYL43341Y: Form 16 TDS 163000.00 vs 26AS TDS 135830.00 (difference 27170.00)
+set_31_form16_only,upload_091_form16_part_a_b.pdf,HARJEET KULKARNI,below_60,811000,0,54000,new,-,0,67290,0,new,67290,0,0,0,-
+set_32_form16_only,upload_092_form16_part_a_b.pdf,NIKHIL ROY,below_60,2376000,410700,23000,old,80C=150000,0,483130,286260,new,196870,410700,124440,0,-
+set_33_form16_only_old_regime,upload_093_form16_part_a_b.pdf,SURESH DUTTA,below_60,1595000,97600,0,old,80C=150000 80D=50000 80CCD(1B)=50000,386000,102750,112320,old,9570,97600,0,5150,-
+set_34_form16_only,upload_094_form16_part_a_b.pdf,BHAVNA PILLAI,below_60,1200000,0,47000,new,-,0,163800,0,new,163800,0,0,0,-
+set_35_form16_only,upload_095_form16_part_a_b.pdf,RAHUL DESAI,below_60,771000,0,131500,new,-,0,58970,0,new,58970,0,0,0,-
+set_36_form16_only_old_regime,upload_096_form16_part_a_b.pdf,GURPREET KULKARNI,below_60,1591000,111300,0,old,80C=150000 80D=25000 80CCD(1B)=50000 80E=76000,354000,92770,111700,old,18930,111300,18530,0,-
+set_37_form16_only_senior,upload_097_form16_part_a_b.pdf,RAJESH KHAN,60_to_80,784000,14300,122500,old,80C=120000 80D=12000,81000,14270,0,new,14270,14300,14300,0,-
+set_38_form16_only,upload_098_form16_part_a_b.pdf,KOMAL QURESHI,below_60,1481000,211700,108000,old,80C=50000 80D=25000 80CCD(1B)=50000,0,211720,94540,new,117180,211700,117160,0,-
+set_39_form16_only,upload_099_form16_part_a_b.pdf,ROHAN JAIN,below_60,947000,62600,0,old,80C=90000 80CCD(1B)=50000,0,65940,0,new,65940,62600,62600,0,-
+set_40_form16_only,upload_100_form16_part_a_b.pdf,JOSEPH FERNANDES,below_60,1438000,161900,0,old,80C=150000,0,190480,87830,new,102650,161900,74070,0,-

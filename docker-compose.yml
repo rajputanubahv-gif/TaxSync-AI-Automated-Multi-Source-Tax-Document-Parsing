@@ -1,0 +1,41 @@
+# Server deployment: PostgreSQL + TaxSync AI.
+# 1. python backend/scripts/gen_keys.py  -> put SECRET_KEY, ENCRYPTION_KEY and POSTGRES_PASSWORD=<anything long> in ./.env
+# 2. docker compose up --build -d        -> http://localhost:5000
+# Put an HTTPS reverse proxy in front for internet use (then COOKIE_SECURE can stay 1).
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: taxsync
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: taxsync
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U taxsync"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://taxsync:${POSTGRES_PASSWORD}@db:5432/taxsync
+      SECRET_KEY: ${SECRET_KEY:?run backend/scripts/gen_keys.py}
+      ENCRYPTION_KEY: ${ENCRYPTION_KEY:?run backend/scripts/gen_keys.py}
+      COOKIE_SECURE: ${COOKIE_SECURE:-0}          # 1 once HTTPS is in front
+      RETENTION_HOURS: ${RETENTION_HOURS:-24}
+      METRICS_TOKEN: ${METRICS_TOKEN:-}
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./backend/models:/app/backend/models:ro
+      - uploads:/app/backend/uploads
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  uploads:

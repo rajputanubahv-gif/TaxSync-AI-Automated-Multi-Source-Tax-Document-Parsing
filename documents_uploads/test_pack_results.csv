@@ -1,0 +1,6 @@
+﻿set,files,seconds,app_cheaper,app_old_tax,app_new_tax,expected_cheaper,expected_old_tax,expected_new_tax,match,case_id
+set_01,3,14.3,new,155880,98720,new,155880,98720,yes,d67d2a1b79cb4ba39f9580284644cbda
+set_02_old_regime,3,14.3,old,185170,217360,old,185170,217360,yes,fca3d74d770e4b1a9c301905eadf8f0a
+set_03,3,14.3,new,1902360,1628080,new,1902360,1628080,yes,e7399f72855e4a239793de94a3e42e2d
+set_04,3,14.3,new,1009790,760420,new,1009790,760420,yes,351f96a58f8847c1a80747d34590add2
+set_05_senior,3,14.4,new,116580,0,new,116580,0,yes,cc5e6b6d4645430380804b729cf425d3

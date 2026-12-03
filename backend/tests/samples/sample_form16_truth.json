@@ -1,0 +1,66 @@
+{
+ "doc_type": "form16",
+ "cert_no": "FRFGFNJ",
+ "last_updated": "2023-09-21",
+ "employer": {
+  "name": "KEYSTONE CONSULTING LIMITED",
+  "addr": {
+   "line": "House 7, Patel Chowk",
+   "city": "Bengaluru",
+   "state": "Karnataka",
+   "pin": "560294"
+  },
+  "email": "accounts@keystone.example",
+  "phone": "+(91)80-73869186"
+ },
+ "employee": {
+  "name": "BHAVNA SAXENA",
+  "addr": {
+   "line": "Door No. 5-21, Ashok Vihar",
+   "city": "Ranchi",
+   "state": "Jharkhand",
+   "pin": "834317"
+  }
+ },
+ "deductor_pan": "QOUCE1642C",
+ "tan": "LGKW62358B",
+ "employee_pan": "EKWPS7373X",
+ "ay": "2024-25",
+ "period_from": "2023-04-01",
+ "period_to": "2023-06-30",
+ "quarters": [
+  {
+   "q": "Q1",
+   "receipt": "QABWWXNF",
+   "paid": 569580,
+   "ded": 118735,
+   "dep": 118735
+  }
+ ],
+ "total_paid": 569580,
+ "total_ded": 118735,
+ "total_dep": 118735,
+ "challans": [
+  {
+   "sl": 1,
+   "amt": 80910,
+   "bsr": "8448648",
+   "date": "2023-06-21",
+   "serial": "88186",
+   "status": "F"
+  },
+  {
+   "sl": 2,
+   "amt": 37825,
+   "bsr": "7880533",
+   "date": "2023-06-25",
+   "serial": "30800",
+   "status": "F"
+  }
+ ],
+ "signatory": "RAHUL DUTTA",
+ "signatory_parent": "BHAVNA QURESHI",
+ "designation": "AUTHORISED SIGNATORY",
+ "place": "BENGALURU",
+ "sign_date": "2023-10-18"
+}

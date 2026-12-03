@@ -1,0 +1,657 @@
+{
+ "form16": {
+  "doc_type": "form16",
+  "cert_no": "SBVQJWA",
+  "last_updated": "2026-05-31",
+  "employer": {
+   "name": "VERTEX INDUSTRIES PVT LTD",
+   "addr": {
+    "line": "House 7, Nehru Colony",
+    "city": "Ranchi",
+    "state": "Jharkhand",
+    "pin": "834425"
+   },
+   "email": "accounts@vertex.example",
+   "phone": "+(91)53-04054376"
+  },
+  "employee": {
+   "name": "FARHAN MALHOTRA",
+   "addr": {
+    "line": "Plot 17, Temple Road",
+    "city": "Nagpur",
+    "state": "Maharashtra",
+    "pin": "440039"
+   }
+  },
+  "deductor_pan": "SIYCJ1723T",
+  "tan": "MDCQ48935R",
+  "employee_pan": "WZGPM8125Z",
+  "ay": "2026-27",
+  "period_from": "2025-08-01",
+  "period_to": "2026-02-28",
+  "quarters": [
+   {
+    "q": "Q2",
+    "receipt": "EKSVNQTA",
+    "paid": 311423,
+    "ded": 55850,
+    "dep": 55850
+   },
+   {
+    "q": "Q3",
+    "receipt": "LFSBMMTA",
+    "paid": 467134,
+    "ded": 83775,
+    "dep": 83775
+   },
+   {
+    "q": "Q4",
+    "receipt": "BOKQHFOF",
+    "paid": 311423,
+    "ded": 55850,
+    "dep": 55850
+   }
+  ],
+  "total_paid": 1089980,
+  "total_ded": 195475,
+  "total_dep": 195475,
+  "challans": [
+   {
+    "sl": 1,
+    "amt": 195475,
+    "bsr": "0052180",
+    "date": "2026-02-20",
+    "serial": "30506",
+    "status": "F"
+   }
+  ],
+  "signatory": "TARUN DUTTA",
+  "signatory_parent": "KAVITA PATEL",
+  "designation": "AUTHORISED SIGNATORY",
+  "place": "RANCHI",
+  "sign_date": "2026-07-05"
+ },
+ "form26as": {
+  "doc_type": "form26as",
+  "pan": "WZGPM8125Z",
+  "name": "FARHAN MALHOTRA",
+  "address": {
+   "line": "Plot 17, Temple Road",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "pin": "440039"
+  },
+  "fy": "2025-26",
+  "ay": "2026-27",
+  "status": "Active and Operative",
+  "data_till": "2026-04-23",
+  "deductors": [
+   {
+    "name": "VERTEX INDUSTRIES PVT LTD",
+    "tan": "MDCQ48935R",
+    "rows": [
+     {
+      "sec": "192",
+      "txn": "2025-08-31",
+      "status": "F",
+      "book": "2025-10-11",
+      "remark": "-",
+      "paid": 155711,
+      "ded": 27925,
+      "dep": 27925
+     },
+     {
+      "sec": "192",
+      "txn": "2025-09-30",
+      "status": "F",
+      "book": "2025-11-19",
+      "remark": "-",
+      "paid": 155711,
+      "ded": 27925,
+      "dep": 27925
+     },
+     {
+      "sec": "192",
+      "txn": "2025-10-31",
+      "status": "F",
+      "book": "2025-12-01",
+      "remark": "-",
+      "paid": 155711,
+      "ded": 27925,
+      "dep": 27925
+     },
+     {
+      "sec": "192",
+      "txn": "2025-11-30",
+      "status": "F",
+      "book": "2025-12-18",
+      "remark": "-",
+      "paid": 155711,
+      "ded": 27925,
+      "dep": 27925
+     },
+     {
+      "sec": "192",
+      "txn": "2025-12-31",
+      "status": "F",
+      "book": "2026-02-28",
+      "remark": "-",
+      "paid": 155711,
+      "ded": 27925,
+      "dep": 27925
+     },
+     {
+      "sec": "192",
+      "txn": "2026-01-31",
+      "status": "F",
+      "book": "2026-03-31",
+      "remark": "-",
+      "paid": 155711,
+      "ded": 27925,
+      "dep": 27925
+     },
+     {
+      "sec": "192",
+      "txn": "2026-02-28",
+      "status": "F",
+      "book": "2026-04-12",
+      "remark": "-",
+      "paid": 155714,
+      "ded": 27925,
+      "dep": 27925
+     }
+    ],
+    "tot_paid": 1089980,
+    "tot_ded": 195475,
+    "tot_dep": 195475
+   },
+   {
+    "name": "PRIME CITIZENS BANK",
+    "tan": "QWKS76625K",
+    "rows": [
+     {
+      "sec": "194A",
+      "txn": "2025-05-16",
+      "status": "F",
+      "book": "2025-07-05",
+      "remark": "-",
+      "paid": 5142,
+      "ded": 0,
+      "dep": 0
+     },
+     {
+      "sec": "194A",
+      "txn": "2025-05-31",
+      "status": "F",
+      "book": "2025-07-16",
+      "remark": "-",
+      "paid": 262,
+      "ded": 0,
+      "dep": 0
+     },
+     {
+      "sec": "194A",
+      "txn": "2025-09-23",
+      "status": "F",
+      "book": "2025-11-26",
+      "remark": "-",
+      "paid": 803,
+      "ded": 0,
+      "dep": 0
+     },
+     {
+      "sec": "194A",
+      "txn": "2026-03-19",
+      "status": "F",
+      "book": "2026-04-10",
+      "remark": "-",
+      "paid": 590,
+      "ded": 0,
+      "dep": 0
+     }
+    ],
+    "tot_paid": 6797,
+    "tot_ded": 0,
+    "tot_dep": 0
+   }
+  ],
+  "part_c": []
+ },
+ "bank_statement": {
+  "doc_type": "bank_statement",
+  "bank": "Prime Citizens Bank",
+  "name": "FARHAN MALHOTRA",
+  "address": {
+   "line": "Plot 17, Temple Road",
+   "city": "Nagpur",
+   "state": "Maharashtra",
+   "pin": "440039"
+  },
+  "acct": "8260468688491845",
+  "branch": "PUNE MARKET",
+  "desc": "SAVINGS ACCOUNT - REGULAR",
+  "rate": "2.7",
+  "stmt_date": "2025-10-02",
+  "from": "2025-07-16",
+  "to": "2025-09-30",
+  "opening": 7950.37,
+  "txns": [
+   {
+    "date": "2025-07-17",
+    "desc": "UPI/053952249909/BIG CART SUPERSTORE",
+    "ref": "UPI724051927",
+    "amt": 54.66,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 7895.71
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "UPI/559787282518/TRAVEL HUB",
+    "ref": "UPI743848298",
+    "amt": 371.99,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 7523.72
+   },
+   {
+    "date": "2025-07-18",
+    "desc": "ATM WDL-ATM 1397 NBX NAGPUR IN-",
+    "ref": "",
+    "amt": 3000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 4523.72
+   },
+   {
+    "date": "2025-07-21",
+    "desc": "ATM WDL-ATM 8430 NBX CHANDIGARH IN-",
+    "ref": "",
+    "amt": 3000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 1523.72
+   },
+   {
+    "date": "2025-07-23",
+    "desc": "BY TRANSFER-NEFT CSPE0294043 RAJESH KHANNA",
+    "ref": "241787135774",
+    "amt": 1500,
+    "kind": "cr",
+    "cat": "transfer_in",
+    "bal": 3023.72
+   },
+   {
+    "date": "2025-07-24",
+    "desc": "UPI/724509040530/SPEEDY CABS",
+    "ref": "UPI274390637",
+    "amt": 2033.42,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 990.3
+   },
+   {
+    "date": "2025-07-26",
+    "desc": "POS PRCH-POS 772366 BIG CART SUPERSTORE",
+    "ref": "",
+    "amt": 445.15,
+    "kind": "dr",
+    "cat": "pos_purchase",
+    "bal": 545.15
+   },
+   {
+    "date": "2025-07-27",
+    "desc": "ATM WDL-ATM 9186 APX RANCHI IN-",
+    "ref": "",
+    "amt": 222.57,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 322.58
+   },
+   {
+    "date": "2025-07-28",
+    "desc": "UPI/057332908307/HOME NEEDS STORE",
+    "ref": "UPI435502027",
+    "amt": 111.29,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 211.29
+   },
+   {
+    "date": "2025-07-28",
+    "desc": "POS PRCH-POS 197313 CITY PHARMACY",
+    "ref": "",
+    "amt": 55.64,
+    "kind": "dr",
+    "cat": "pos_purchase",
+    "bal": 155.65
+   },
+   {
+    "date": "2025-08-07",
+    "desc": "BY TRANSFER-NEFT BUHB0809422 VERTEX INDUSTRIES PVT LT SAL AUG",
+    "ref": "524514372641",
+    "amt": 139389.49,
+    "kind": "cr",
+    "cat": "salary",
+    "bal": 139545.14
+   },
+   {
+    "date": "2025-08-08",
+    "desc": "UPI/302517172808/HOME NEEDS STORE",
+    "ref": "UPI882525499",
+    "amt": 240.7,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 139304.44
+   },
+   {
+    "date": "2025-08-09",
+    "desc": "UPI/858837856431/TRAVEL HUB",
+    "ref": "UPI359103982",
+    "amt": 1311.47,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 137992.97
+   },
+   {
+    "date": "2025-08-10",
+    "desc": "UPI/729275250465/CITY PHARMACY",
+    "ref": "UPI311515294",
+    "amt": 250.25,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 137742.72
+   },
+   {
+    "date": "2025-08-16",
+    "desc": "UPI/119144438709/CAFE AROMA",
+    "ref": "UPI103094787",
+    "amt": 516.65,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 137226.07
+   },
+   {
+    "date": "2025-08-16",
+    "desc": "ATM WDL-ATM 869 NBX LUCKNOW IN-",
+    "ref": "",
+    "amt": 3000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 134226.07
+   },
+   {
+    "date": "2025-08-17",
+    "desc": "POS PRCH-POS 330140 DIGITAL MART",
+    "ref": "",
+    "amt": 372.57,
+    "kind": "dr",
+    "cat": "pos_purchase",
+    "bal": 133853.5
+   },
+   {
+    "date": "2025-08-22",
+    "desc": "ATM WDL-ATM 6202 NBX JAIPUR IN-",
+    "ref": "",
+    "amt": 10000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 123853.5
+   },
+   {
+    "date": "2025-08-22",
+    "desc": "POS PRCH-POS 057386 FRESH BASKET GROCERS",
+    "ref": "",
+    "amt": 3863.23,
+    "kind": "dr",
+    "cat": "pos_purchase",
+    "bal": 119990.27
+   },
+   {
+    "date": "2025-08-23",
+    "desc": "TO TRANSFER-INB FIBERNET BROADBAND Pay06958279",
+    "ref": "IG46867792821379",
+    "amt": 487,
+    "kind": "dr",
+    "cat": "bill_payment",
+    "bal": 119503.27
+   },
+   {
+    "date": "2025-08-23",
+    "desc": "ATM WDL-ATM 7585 NBX RANCHI IN-",
+    "ref": "",
+    "amt": 1000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 118503.27
+   },
+   {
+    "date": "2025-08-23",
+    "desc": "ATM WDL-ATM 7750 APX BHUBANESWAR IN-",
+    "ref": "",
+    "amt": 2000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 116503.27
+   },
+   {
+    "date": "2025-08-24",
+    "desc": "UPI/024902632777/BOOK NOOK",
+    "ref": "UPI319782242",
+    "amt": 712.07,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 115791.2
+   },
+   {
+    "date": "2025-08-24",
+    "desc": "UPI/070239015282/SPEEDY CABS",
+    "ref": "UPI144315480",
+    "amt": 350.81,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 115440.39
+   },
+   {
+    "date": "2025-08-25",
+    "desc": "TO TRANSFER-INB FIBERNET BROADBAND Pay46035860",
+    "ref": "IG05840342203889",
+    "amt": 237,
+    "kind": "dr",
+    "cat": "bill_payment",
+    "bal": 115203.39
+   },
+   {
+    "date": "2025-08-25",
+    "desc": "UPI/632233580561/QUICKBITE FOODS",
+    "ref": "UPI222599711",
+    "amt": 521.93,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 114681.46
+   },
+   {
+    "date": "2025-08-25",
+    "desc": "POS PRCH-POS 811220 URBAN THREADS",
+    "ref": "",
+    "amt": 4401.71,
+    "kind": "dr",
+    "cat": "pos_purchase",
+    "bal": 110279.75
+   },
+   {
+    "date": "2025-09-04",
+    "desc": "TO TRANSFER-INB FIBERNET BROADBAND Pay19849348",
+    "ref": "IG07027500125367",
+    "amt": 98,
+    "kind": "dr",
+    "cat": "bill_payment",
+    "bal": 110181.75
+   },
+   {
+    "date": "2025-09-06",
+    "desc": "BY TRANSFER-NEFT AIST0138546 VERTEX INDUSTRIES PVT LT SAL SEP",
+    "ref": "882861855754",
+    "amt": 139389.49,
+    "kind": "cr",
+    "cat": "salary",
+    "bal": 249571.24
+   },
+   {
+    "date": "2025-09-07",
+    "desc": "UPI/134776643527/DIGITAL MART",
+    "ref": "UPI699548767",
+    "amt": 260.76,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 249310.48
+   },
+   {
+    "date": "2025-09-09",
+    "desc": "EMI 6871740278 LOAN A/C",
+    "ref": "EMI08157172",
+    "amt": 25110.0,
+    "kind": "dr",
+    "cat": "emi",
+    "bal": 224200.48
+   },
+   {
+    "date": "2025-09-09",
+    "desc": "UPI/582161376996/URBAN THREADS",
+    "ref": "UPI121037500",
+    "amt": 2184.16,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 222016.32
+   },
+   {
+    "date": "2025-09-17",
+    "desc": "ATM WDL-ATM 5235 NBX BHOPAL IN-",
+    "ref": "",
+    "amt": 5000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 217016.32
+   },
+   {
+    "date": "2025-09-18",
+    "desc": "ATM WDL-ATM 9838 BUB JAIPUR IN-",
+    "ref": "",
+    "amt": 3000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 214016.32
+   },
+   {
+    "date": "2025-09-19",
+    "desc": "UPI/404171291012/BOOK NOOK",
+    "ref": "UPI924847867",
+    "amt": 761.0,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 213255.32
+   },
+   {
+    "date": "2025-09-21",
+    "desc": "TO TRANSFER-INB INSURANCE PREMIUM Pay00889871",
+    "ref": "IG19786917041237",
+    "amt": 184,
+    "kind": "dr",
+    "cat": "bill_payment",
+    "bal": 213071.32
+   },
+   {
+    "date": "2025-09-21",
+    "desc": "UPI/605034783595/BIG CART SUPERSTORE",
+    "ref": "UPI536758484",
+    "amt": 242.0,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 212829.32
+   },
+   {
+    "date": "2025-09-22",
+    "desc": "TO TRANSFER-INB DTH RECHARGE Pay79088852",
+    "ref": "IG82239286338243",
+    "amt": 1299,
+    "kind": "dr",
+    "cat": "bill_payment",
+    "bal": 211530.32
+   },
+   {
+    "date": "2025-09-22",
+    "desc": "UPI/060431186421/GADGET GALAXY",
+    "ref": "UPI617095070",
+    "amt": 349.86,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 211180.46
+   },
+   {
+    "date": "2025-09-26",
+    "desc": "POS PRCH-POS 522304 TRAVEL HUB",
+    "ref": "",
+    "amt": 340.45,
+    "kind": "dr",
+    "cat": "pos_purchase",
+    "bal": 210840.01
+   },
+   {
+    "date": "2025-09-27",
+    "desc": "ATM WDL-ATM 5006 NBX RANCHI IN-",
+    "ref": "",
+    "amt": 10000.0,
+    "kind": "dr",
+    "cat": "atm_withdrawal",
+    "bal": 200840.01
+   },
+   {
+    "date": "2025-09-28",
+    "desc": "UPI/281824016197/HOME NEEDS STORE",
+    "ref": "UPI578852618",
+    "amt": 3201.34,
+    "kind": "dr",
+    "cat": "upi",
+    "bal": 197638.67
+   },
+   {
+    "date": "2025-09-30",
+    "desc": "BY CREDIT INTEREST-INT.PD",
+    "ref": "",
+    "amt": 793.26,
+    "kind": "cr",
+    "cat": "interest",
+    "bal": 198431.93
+   }
+  ],
+  "title": "Ms."
+ },
+ "form16_part_b": {
+  "s171": 1053980,
+  "perq": 36000,
+  "prof": 0,
+  "gross": 1089980,
+  "hra": 120000,
+  "lta": 0,
+  "ex": 120000,
+  "cur": 969980,
+  "std": 50000,
+  "pt": 2500,
+  "s16": 52500,
+  "sal_inc": 917480,
+  "oth": 0,
+  "gti": 917480,
+  "ded": {
+   "80C": 150000,
+   "80CCD(1B)": 50000,
+   "80D": 25000,
+   "80E": 0,
+   "80G": 0,
+   "80TTA": 0,
+   "80CCD(2)": 0
+  },
+  "via": 225000,
+  "taxable": 692480,
+  "regime": "old"
+ }
+}

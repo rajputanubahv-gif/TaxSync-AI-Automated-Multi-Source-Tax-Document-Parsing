@@ -1,0 +1,147 @@
+{
+ "doc_type": "form26as",
+ "pan": "BWOPG9263G",
+ "name": "RITU GILL",
+ "address": {
+  "line": "H.No. 23, Park Street",
+  "city": "Chandigarh",
+  "state": "Chandigarh",
+  "pin": "160027"
+ },
+ "fy": "2025-26",
+ "ay": "2026-27",
+ "status": "Active and Operative",
+ "data_till": "2026-04-23",
+ "deductors": [
+  {
+   "name": "ZENITH PHARMA LLP",
+   "tan": "ETSZ85461C",
+   "rows": [
+    {
+     "sec": "192",
+     "txn": "2025-04-30",
+     "status": "F",
+     "book": "2025-05-27",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2025-05-31",
+     "status": "F",
+     "book": "2025-07-29",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2025-06-30",
+     "status": "F",
+     "book": "2025-08-09",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2025-07-31",
+     "status": "F",
+     "book": "2025-09-04",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2025-08-31",
+     "status": "F",
+     "book": "2025-09-29",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2025-09-30",
+     "status": "F",
+     "book": "2025-11-01",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2025-10-31",
+     "status": "F",
+     "book": "2025-12-14",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2025-11-30",
+     "status": "F",
+     "book": "2026-01-10",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2025-12-31",
+     "status": "F",
+     "book": "2026-02-20",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2026-01-31",
+     "status": "F",
+     "book": "2026-02-28",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2026-02-28",
+     "status": "F",
+     "book": "2026-03-23",
+     "remark": "-",
+     "paid": 43043,
+     "ded": 283,
+     "dep": 283
+    },
+    {
+     "sec": "192",
+     "txn": "2026-03-31",
+     "status": "F",
+     "book": "2026-05-02",
+     "remark": "-",
+     "paid": 43047,
+     "ded": 287,
+     "dep": 287
+    }
+   ],
+   "tot_paid": 516520,
+   "tot_ded": 3400,
+   "tot_dep": 3400
+  }
+ ],
+ "part_c": []
+}
