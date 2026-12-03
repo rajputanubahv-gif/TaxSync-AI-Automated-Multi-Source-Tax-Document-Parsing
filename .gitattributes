@@ -1,0 +1,9 @@
+backend/models/**/*.keras filter=lfs diff=lfs merge=lfs -text
+backend/models/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
+backend/models/**/*.onnx filter=lfs diff=lfs merge=lfs -text
+backend/models/**/*.bin filter=lfs diff=lfs merge=lfs -text
+backend/models/spacy_ner/ner/** filter=lfs diff=lfs merge=lfs -text
+backend/models/spacy_ner/tok2vec/** filter=lfs diff=lfs merge=lfs -text
+backend/models/spacy_ner/tokenizer filter=lfs diff=lfs merge=lfs -text
+backend/models/spacy_ner/vocab/key2row filter=lfs diff=lfs merge=lfs -text
+backend/models/spacy_ner/vocab/vectors filter=lfs diff=lfs merge=lfs -text

@@ -39,3 +39,7 @@ backend/tests/eval_doctype/
 backend/tests/samples/
 documents_uploads/
 taxsync_backup.dump
+
+# Runtime model assets are required for document processing.
+!backend/models/
+!backend/models/**
